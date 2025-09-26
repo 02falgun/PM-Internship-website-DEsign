@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-powered matching engine for Prime Minister's Internship Scheme (PMIS). Find your perfect 12-month paid internship across India's top 500 companies.">
+    <title>PMIS AI Matching Engine - Prime Minister's Internship Scheme</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>🇮🇳 PMIS</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About PMIS</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+    <header class="hero">
+        <div class="container">
+            <h1>🚀 PMIS AI Matching Engine</h1>
+            <p class="subtitle">Discover your perfect 12-month paid internship under India's Prime Minister's Internship Scheme. Get matched with top companies across 25+ sectors using AI-powered recommendations.</p>
+            <a href="#matching-form" class="cta-button">Start Matching</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="profile-input">
+            <div class="form-header">
+                <h2>📋 Your PMIS Profile & Preferences</h2>
+                <p class="form-subtitle">Complete your profile to get AI-powered internship matches from India's top companies</p>
+            </div>
+
+            <form id="profile-form">
+                <!-- Personal Information Section -->
+                <div class="form-section">
+                    <h3 class="section-title">👤 Personal Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name (as per Aadhaar) <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                                <span class="input-icon">👤</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="age">Age <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <select id="age" name="age" required>
+                                    <option value="">Select your age</option>
+                                    <option value="21">21 years</option>
+                                    <option value="22">22 years</option>
+                                    <option value="23">23 years</option>
+                                    <option value="24">24 years</option>
+                                </select>
+                                <span class="input-icon">🎂</span>
+                            </div>
+                            <small class="field-help">PMIS eligibility: 21-24 years</small>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="education">Highest Education Level <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <select id="education" name="education" required>
+                                    <option value="">Select education level</option>
+                                    <option value="bachelor">Bachelor's Degree</option>
+                                    <option value="master">Master's Degree</option>
+                                    <option value="phd">PhD</option>
+                                    <option value="diploma">Diploma</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <span class="input-icon">🎓</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="current-status">Current Status <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <select id="current-status" name="current-status" required>
+                                    <option value="">Select your current status</option>
+                                    <option value="student">Student</option>
+                                    <option value="unemployed">Unemployed</option>
+                                    <option value="freelancer">Freelancer</option>
+                                    <option value="other">Other (not in full-time employment)</option>
+                                </select>
+                                <span class="input-icon">💼</span>
+                            </div>
+                            <small class="field-help">Must not be in full-time employment</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills & Interests Section -->
+                <div class="form-section">
+                    <h3 class="section-title">🛠️ Skills & Interests</h3>
+                    <p class="section-description">Select all skills and interests that apply to you. This helps us match you with the most relevant internships.</p>
+
+                    <div class="skills-container">
+                        <div class="skills-category">
+                            <h4>💻 Technical Skills</h4>
+                            <div class="skills-grid">
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="programming">
+                                    <span class="checkmark"></span>
+                                    Programming & Software Development
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="data-analysis">
+                                    <span class="checkmark"></span>
+                                    Data Analysis & SQL/Python
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="financial-analysis">
+                                    <span class="checkmark"></span>
+                                    Financial Analysis & Risk Management
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="clinical-research">
+                                    <span class="checkmark"></span>
+                                    Clinical Research & Healthcare
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="product-design">
+                                    <span class="checkmark"></span>
+                                    Product Design & Quality Control
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="market-research">
+                                    <span class="checkmark"></span>
+                                    Market Research & Consumer Behavior
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="ux-design">
+                                    <span class="checkmark"></span>
+                                    UX/UI Design
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="agile-scrum">
+                                    <span class="checkmark"></span>
+                                    Agile/Scrum Methodology
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="user-story-writing">
+                                    <span class="checkmark"></span>
+                                    User Story Writing
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="go-to-market">
+                                    <span class="checkmark"></span>
+                                    Go-to-Market Strategy
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="skills-category">
+                            <h4>🤝 Professional Skills</h4>
+                            <div class="skills-grid">
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="communication">
+                                    <span class="checkmark"></span>
+                                    Communication Skills
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="teamwork">
+                                    <span class="checkmark"></span>
+                                    Teamwork & Collaboration
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="problem-solving">
+                                    <span class="checkmark"></span>
+                                    Problem-Solving
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="adaptability">
+                                    <span class="checkmark"></span>
+                                    Adaptability
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="time-management">
+                                    <span class="checkmark"></span>
+                                    Time Management
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="leadership">
+                                    <span class="checkmark"></span>
+                                    Leadership
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="skills-category">
+                            <h4>📈 Business Skills</h4>
+                            <div class="skills-grid">
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="project-management">
+                                    <span class="checkmark"></span>
+                                    Project Management
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="market-analysis">
+                                    <span class="checkmark"></span>
+                                    Market Analysis
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="financial-management">
+                                    <span class="checkmark"></span>
+                                    Financial Management
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="strategic-planning">
+                                    <span class="checkmark"></span>
+                                    Strategic Planning
+                                </label>
+                                <label class="skill-checkbox">
+                                    <input type="checkbox" name="skills" value="decision-making">
+                                    <span class="checkmark"></span>
+                                    Decision Making
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="certification">Additional Certifications/Courses</label>
+                        <div class="input-wrapper">
+                            <input type="text" id="certification" name="certification" placeholder="e.g., CSPO, PMP, Google Analytics, AWS Certified">
+                            <span class="input-icon">🏆</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="learn">What I want to learn during internship <span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <select id="learn" name="learn" required>
+                                <option value="">Select your learning focus</option>
+                                <option value="technical-skills">Technical Skills Development</option>
+                                <option value="industry-knowledge">Industry-Specific Knowledge</option>
+                                <option value="business-acumen">Business Acumen & Strategy</option>
+                                <option value="leadership">Leadership & Management</option>
+                                <option value="innovation">Innovation & Problem Solving</option>
+                                <option value="networking">Professional Networking</option>
+                                <option value="career-exploration">Career Path Exploration</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="input-icon">📚</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Preferences Section -->
+                <div class="form-section">
+                    <h3 class="section-title">🎯 Internship Preferences</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="sector-preference">Preferred Sector <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <select id="sector-preference" name="sector-preference" required>
+                                    <option value="">Select your preferred sector</option>
+                                    <option value="agriculture">Agriculture & Agri-Tech</option>
+                                    <option value="automotive">Automotive</option>
+                                    <option value="aviation">Aviation & Defence</option>
+                                    <option value="banking">Banking & Financial Services</option>
+                                    <option value="cement">Cement & Building Materials</option>
+                                    <option value="chemical">Chemical Industry</option>
+                                    <option value="consulting">Consulting Services</option>
+                                    <option value="conglomerates">Diversified Conglomerates</option>
+                                    <option value="fmcg">Fast-Moving Consumer Goods (FMCG)</option>
+                                    <option value="jewellery">Gems & Jewellery</option>
+                                    <option value="healthcare">Healthcare</option>
+                                    <option value="housing">Housing</option>
+                                    <option value="infrastructure">Infrastructure & Construction</option>
+                                    <option value="it-software">IT & Software Development</option>
+                                    <option value="leather">Leather and Products</option>
+                                    <option value="manufacturing">Manufacturing & Industrial</option>
+                                    <option value="media">Media, Entertainment & Education</option>
+                                    <option value="mining">Metals & Mining</option>
+                                    <option value="energy">Oil, Gas & Energy</option>
+                                    <option value="pharmaceuticals">Pharmaceuticals</option>
+                                    <option value="retail">Retail & Consumer Durables</option>
+                                    <option value="sports">Sports</option>
+                                    <option value="telecom">Telecom</option>
+                                    <option value="textile">Textile Manufacturing</option>
+                                    <option value="hospitality">Travel & Hospitality</option>
+                                    <option value="all">No Strong Preference</option>
+                                </select>
+                                <span class="input-icon">🏭</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="location-preference">Preferred Location <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <select id="location-preference" name="location-preference" required>
+                                    <option value="">Select your preferred location</option>
+                                    <option value="delhi">Delhi NCR</option>
+                                    <option value="mumbai">Mumbai</option>
+                                    <option value="bangalore">Bangalore</option>
+                                    <option value="chennai">Chennai</option>
+                                    <option value="hyderabad">Hyderabad</option>
+                                    <option value="pune">Pune</option>
+                                    <option value="kolkata">Kolkata</option>
+                                    <option value="ahmedabad">Ahmedabad</option>
+                                    <option value="jaipur">Jaipur</option>
+                                    <option value="surat">Surat</option>
+                                    <option value="chandigarh">Chandigarh</option>
+                                    <option value="remote-india">Remote (India)</option>
+                                    <option value="any">Any Location</option>
+                                </select>
+                                <span class="input-icon">📍</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="company-size">Preferred Company Size</label>
+                        <div class="input-wrapper">
+                            <select id="company-size" name="company-size">
+                                <option value="">Select company size preference</option>
+                                <option value="startup">Startup (1-50 employees)</option>
+                                <option value="small">Small (51-200 employees)</option>
+                                <option value="medium">Medium (201-1000 employees)</option>
+                                <option value="large">Large (1000+ employees)</option>
+                                <option value="any">Any Size</option>
+                            </select>
+                            <span class="input-icon">🏢</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" id="run-engine-btn">
+                        <span class="ai-spark">🚀</span> Find My PMIS Internship Match
+                    </button>
+                    <p class="form-note">By submitting this form, you agree to share your information for internship matching purposes only.</p>
+                </div>
+            </form>
+        </section>
+
+        <section class="visualization-section">
+            <h2>📊 Skill Match Overview</h2>
+            <div class="chart-container">
+                <canvas id="match-chart"></canvas>
+            </div>
+            <p class="chart-caption">This chart shows how your selected skills align with the requirements of your top-matched PMIS internships across India's leading companies.</p>
+        </section>
+
+        <section class="results-section">
+            <h2>🎯 Matched Internships <span id="result-count">(0)</span></h2>
+            <div id="internship-results" class="internship-grid">
+                <p id="initial-message">Complete your PMIS profile above and click 'Find My PMIS Internship Match' to discover personalized internship opportunities from India's top companies. Ensure you meet the eligibility criteria (21-24 years, Indian national, not in full-time employment).</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <h3>🇮🇳 PMIS</h3>
+                    <p>Prime Minister's Internship Scheme</p>
+                </div>
+                <p class="footer-description">
+                    Connecting India's youth with industry leaders through AI-powered internship matching for skill development and career growth.
+                </p>
+                <div class="footer-social">
+                    <a href="https://twitter.com/MinOfCorpAff" target="_blank" class="social-link">🐦</a>
+                    <a href="https://www.linkedin.com/company/ministry-of-corporate-affairs" target="_blank" class="social-link">💼</a>
+                    <a href="https://www.youtube.com/user/MCAIndiaOfficial" target="_blank" class="social-link">📺</a>
+                    <a href="https://www.facebook.com/MinistryofCorporateAffairs" target="_blank" class="social-link">📘</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About PMIS</a></li>
+                    <li><a href="contact.html">Contact & Support</a></li>
+                    <li><a href="https://pminternship.mca.gov.in" target="_blank">Official Portal</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul class="footer-links">
+                    <li><a href="mailto:support@pminternship.mca.gov.in">Email Support</a></li>
+                    <li><a href="tel:1800-XXX-XXXX">Helpline: 1800-XXX-XXXX</a></li>
+                    <li><a href="https://www.mca.gov.in" target="_blank">Ministry of Corporate Affairs</a></li>
+                    <li><a href="https://www.skillindia.gov.in" target="_blank">Skill India Portal</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul class="footer-links">
+                    <li><a href="https://www.nsdcindia.org" target="_blank">NSDC</a></li>
+                    <li><a href="https://www.aicte-india.org" target="_blank">AICTE</a></li>
+                    <li><a href="https://www.ugc.ac.in" target="_blank">UGC</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2025 PMIS AI Matching Engine | Powered by Prime Minister's Internship Scheme</p>
+                <p>Ministry of Corporate Affairs, Government of India</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.7.1/dist/chart.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
